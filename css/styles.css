@@ -316,8 +316,9 @@ textarea.form-control { resize: vertical; min-height: 100px; }
   gap: 1.5rem;
 }
 .header-logo { display: flex; align-items: center; flex-shrink: 0; text-decoration: none; }
-.site-logo { height: 56px; width: auto; display: block; }
-@media (max-width: 768px) { .site-logo { height: 44px; } }
+.site-logo { height: 62px; width: auto; max-width: 280px; display: block; object-fit: contain; }
+@media (max-width: 1100px) { .site-logo { height: 52px; max-width: 220px; } }
+@media (max-width: 768px) { .site-logo { height: 42px; max-width: 180px; } }
 .logo-text { display: flex; flex-direction: column; }
 .logo-name {
   font-family: var(--font-serif);
